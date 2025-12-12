@@ -1,5 +1,7 @@
 //Start coding here
-const greeting = "Hello ! 😁";
+const greeting = () => {
+ return console.log("Hello ! 😁");
+}
 
 greeting();
 
